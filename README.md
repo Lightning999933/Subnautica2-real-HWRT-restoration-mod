@@ -18,3 +18,5 @@ then: extract the contents of the "subnautica2 HWRTmod-github.zip" (NOTE: that y
 then: extract the "HWRT-CacheBuilder.zip" run the .CMD file, find the main folder of your games installation, and where you installed the editor, and have it build the shaders
 ### for the HWRT mod to become active the game must be launched with the "launch-HWRT.cmd" 
 once in game pressing F8/F9 should enable and disable HWRT at runtime however,  ***I recomend using a console unlocker mod because it will allow you to access more configuration and debug options***
+
+lets finish with a confession: this mod is vibe coded, even though i myself have quite a bit of experience configuring lumen, VSM, etc to get better visual quality from them..
