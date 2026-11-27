@@ -17,4 +17,4 @@ the UE 5.7.4 editor installed on your computer (this is because one of the files
 then: extract the contents of the "subnautica2 HWRTmod-github.zip" (NOTE: that you might need to use winrar or 7zip to do this due to the compression technique involved) to the games main folder (should just work)
 then: extract the "HWRT-CacheBuilder.zip" run the .CMD file, find the main folder of your games installation, and where you installed the editor, and have it build the shaders
 ### for the HWRT mod to become active the game must be launched with the "launch-HWRT.cmd" 
-once in game pressing F8/F9 should enable and disable HWRT at runtime however, ### I recomend using a console unlocker mod because it will allow you to access more configuration options
+once in game pressing F8/F9 should enable and disable HWRT at runtime however,  ***I recomend using a console unlocker mod because it will allow you to access more configuration and debug options***
