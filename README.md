@@ -1,6 +1,10 @@
 # Subnautica2-real-HWRT-restoration-mod
 uses the base UE 5.7.4 engines shader files to restore the files that were removed from the game when the developers shipped
 
+# This mod actually Restores HW lumen into the game
+### there are a lot of mods for various UE5 games that claim to enable HW lumen - HW RT, i am mostly referring to engine.ini tweaks that contain CVAR's such as r.Lumen.HardwareRayTracing set to 1 (enable)
+the issue is that most of these games DO NOT SHIP with the files necessary for HWRT to actually enable, when you enter this command in this games via the console, you will notice that there is a large stutter, and neither the output image nor the performance change, this is because since the files needed for HWRT arent present, the engine decides to 'no-op' it instead o freezing/crashing, the game still uses SW lumen, as can be confirmed by lumens debug veiw (r.lumen.visualize 1) 
+
 # Known issues:
 HWRT doesnt yet work properly with the games customized volumetric fog
 HW megalights when enabled will A: be extremely noisy, B: have major artifacting, i do not recomend using it
@@ -20,4 +24,4 @@ then: extract the "HWRT-CacheBuilder.zip" run the .CMD file, find the main folde
 once in game pressing F8/F9 should enable and disable HWRT at runtime however,  ***I recomend using a console unlocker mod because it will allow you to access more configuration and debug options***
 
 lets finish with a confession: this mod is vibe coded, even though i myself have quite a bit of experience configuring lumen, VSM, etc to get better visual quality from them..
-(uhh chatGPT's codex to be specific)
+(OpenAI codex to be specific)
